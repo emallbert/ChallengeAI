@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portale Studente - PoliAI 2040</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo-link">
+                <div class="logo">
+                    <div class="logo-mark">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="4" y="4" width="52" height="52" rx="8" stroke="url(#logoGrad4)" stroke-width="2.5"/>
+                            <path d="M16 44V16H28C32 16 35 19 35 23C35 27 32 30 28 30H22" stroke="url(#logoGrad4)" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="42" cy="38" r="6" fill="url(#logoGrad4)"/>
+                            <circle cx="42" cy="38" r="2" fill="#0a0e27"/>
+                            <defs>
+                                <linearGradient id="logoGrad4" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#00d4ff"/>
+                                    <stop offset="100%" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">PoliAI</span>
+                        <span class="logo-subtitle">Politecnico di Torino · 2040</span>
+                    </div>
+                </div>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tutor-ai.html">Tutor AI</a></li>
+                    <li><a href="feedback-ai.html">Feedback AI</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions"></div>
+        </div>
+    </header>
+
+    <div class="login-wrap">
+        <div class="login-card">
+            <h1>Portale Studente</h1>
+            <p class="lead">Accedi con le tue credenziali Politecnico per entrare nel tuo spazio personale.</p>
+
+            <form class="login-form" onsubmit="event.preventDefault(); alert('Il portale studente sarà attivato nella prossima fase di sviluppo.');">
+                <div class="field">
+                    <label for="matricola">Matricola</label>
+                    <input id="matricola" type="text" placeholder="s2040xxxx" autocomplete="username" required>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input id="password" type="password" placeholder="••••••••" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    Accedi
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </form>
+
+            <div class="login-divider">oppure</div>
+
+            <button class="btn btn-ghost" style="width: 100%; justify-content: center;">
+                <span class="portal-dot" style="background: var(--ai-cyan); box-shadow: 0 0 8px var(--ai-cyan);"></span>
+                Accedi con NeuroID
+            </button>
+
+            <div class="login-extra">
+                <a href="#">Hai dimenticato la password?</a>
+                <span style="opacity:0.4; margin: 0 10px;">·</span>
+                <a href="#">Primo accesso</a>
+            </div>
+
+            <div style="margin-top: 32px; padding: 16px; background: rgba(0, 212, 255, 0.06); border: 1px solid var(--border-strong); border-radius: var(--radius); font-size: 12px; color: var(--text-secondary); text-align: center;">
+                <strong style="color: var(--ai-cyan);">⚡ In sviluppo:</strong> il portale studente con dashboard,
+                tutor AI personali, libretto e statistiche di apprendimento sarà disponibile nella prossima fase.
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                <div>© 2040 Politecnico di Torino · P.IVA 00518460019</div>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie</a>
+                    <a href="#">Audit AI pubblico</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutor AI - PoliAI 2040 | L'intelligenza artificiale che studia con te</title>
+    <meta name="description" content="Ogni docente del PoliTo addestra un tutor AI personale per i propri studenti: esercizi, riassunti, quiz, formulari e pianificazione di studio individuale.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+
+    <div class="utility-bar">
+        <div class="container utility-content">
+            <div class="utility-left">
+                <span class="ai-status"><span class="status-dot"></span> Sistema PoliAI · Online</span>
+                <span class="utility-divider">|</span>
+                <span class="ai-info">Modello neurale v17.3 · Latenza 4ms</span>
+            </div>
+            <div class="utility-right">
+                <a href="#" class="utility-link">IT</a>
+                <a href="#" class="utility-link">EN</a>
+                <span class="utility-divider">|</span>
+                <a href="#" class="utility-link">Accessibilità Neurale</a>
+                <a href="#" class="utility-link">Mappa</a>
+                <a href="#" class="utility-link">Contatti</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo-link">
+                <div class="logo">
+                    <div class="logo-mark">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="4" y="4" width="52" height="52" rx="8" stroke="url(#logoGrad2)" stroke-width="2.5"/>
+                            <path d="M16 44V16H28C32 16 35 19 35 23C35 27 32 30 28 30H22" stroke="url(#logoGrad2)" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="42" cy="38" r="6" fill="url(#logoGrad2)"/>
+                            <circle cx="42" cy="38" r="2" fill="#0a0e27"/>
+                            <defs>
+                                <linearGradient id="logoGrad2" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#00d4ff"/>
+                                    <stop offset="100%" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">PoliAI</span>
+                        <span class="logo-subtitle">Politecnico di Torino · 2040</span>
+                    </div>
+                </div>
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#ateneo">Ateneo Aumentato</a></li>
+                    <li><a href="tutor-ai.html">Tutor AI</a></li>
+                    <li><a href="feedback-ai.html">Feedback AI</a></li>
+                    <li><a href="index.html#ricerca">Ricerca</a></li>
+                    <li><a href="index.html#campus">Campus Neurale</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-portal">
+                    <span class="portal-dot"></span>
+                    Portale Studente
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="subpage-hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
+        <div class="container subpage-hero-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                Didattica Aumentata
+                <span>›</span>
+                Tutor AI
+            </div>
+            <span class="section-eyebrow">// Didattica simbiotica</span>
+            <h1 class="subpage-title">
+                Un <span class="gradient-text">tutor AI</span> per ogni docente.<br>
+                Per ogni studente.
+            </h1>
+            <p class="subpage-lead">
+                I professori del Politecnico di Torino addestrano la propria intelligenza artificiale e la mettono
+                a disposizione di chi segue il loro corso. Non sostituisce la lezione frontale: la potenzia,
+                personalizzandola al singolo studente.
+            </p>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">// Come funziona</span>
+                <h2 class="section-title">Dal docente, allo studente,<br>passando per l'AI.</h2>
+            </div>
+
+            <div class="how-grid">
+                <div class="how-card">
+                    <div class="how-step-num">FASE 01</div>
+                    <h3>Il docente addestra il proprio tutor</h3>
+                    <p>
+                        Ogni professore alimenta il proprio tutor AI con il materiale del corso: dispense,
+                        esercitazioni, soluzioni guidate, slide, articoli scientifici, registrazioni delle lezioni.
+                    </p>
+                    <ul>
+                        <li>Database vivente, aggiornato in tempo reale</li>
+                        <li>Approvazione esplicita dei contenuti generati</li>
+                        <li>Allineamento con il syllabus ufficiale</li>
+                    </ul>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-step-num">FASE 02</div>
+                    <h3>Lo studente accede al tutor 24/7</h3>
+                    <p>
+                        Dal portale studente, ogni iscritto al corso ha la propria istanza personale del tutor.
+                        Può chiedere chiarimenti, esercizi, riassunti, revisioni in qualsiasi momento.
+                    </p>
+                    <ul>
+                        <li>Conversazione naturale, vocale o scritta</li>
+                        <li>Zero limiti di sessione, zero attese</li>
+                        <li>Memoria persistente del percorso individuale</li>
+                    </ul>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-step-num">FASE 03</div>
+                    <h3>L'AI organizza il tuo studio</h3>
+                    <p>
+                        Il tutor analizza i tuoi progressi e costruisce una pianificazione settimanale realistica:
+                        sa di quanto tempo disponi, quali esami hai, dove stai facendo più fatica.
+                    </p>
+                    <ul>
+                        <li>Priorità di studio basate sulle tue lacune</li>
+                        <li>Stima dei tempi calibrata sul tuo ritmo</li>
+                        <li>Allineamento con calendario didattico</li>
+                    </ul>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-step-num">FASE 04</div>
+                    <h3>Genera materiale su misura per te</h3>
+                    <p>
+                        Riassunti, schemi, formulari, quiz, mappe concettuali: tutto generato per il tuo profilo
+                        cognitivo, non per la classe media. Il tuo tutor sa quali esempi ti aiutano davvero.
+                    </p>
+                    <ul>
+                        <li>Riassunti graduati per il tuo livello</li>
+                        <li>Quiz adattivi che colpiscono le tue debolezze</li>
+                        <li>Formulari personali esportabili</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities grid -->
+    <section class="info-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">// Cosa può fare il tuo tutor</span>
+                <h2 class="section-title">Sei strumenti di studio,<br>una sola intelligenza.</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">📚</div>
+                    <h3>Database di materiale</h3>
+                    <p>Accesso istantaneo a tutto il materiale del corso, con citazioni alla fonte e versionamento.
+                       Quando un libro o una dispensa cambia, il tuo tutor lo sa subito.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🎯</div>
+                    <h3>Esercizi mirati</h3>
+                    <p>Esercizi generati o selezionati dal database del docente, ordinati per priorità in base a
+                       cosa ancora non padroneggi. Niente esercizi inutili.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📝</div>
+                    <h3>Riassunti personali</h3>
+                    <p>Sintesi di capitoli e argomenti con il livello di profondità giusto per te. Più dettagliati
+                       dove sei debole, più sintetici dove sei forte.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🃏</div>
+                    <h3>Carte e formulari</h3>
+                    <p>Flashcard adattive con ripetizione spaziata, formulari sempre aggiornati e organizzati per
+                       argomento. Stampabili o consultabili in AR.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🧪</div>
+                    <h3>Quiz adattivi</h3>
+                    <p>Test che cambiano in tempo reale in base alle tue risposte: se padroneggi un concetto, si
+                       passa al successivo. Se sbagli, si scava.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📊</div>
+                    <h3>Statistiche di competenza</h3>
+                    <p>Una mappa visiva delle tue competenze, argomento per argomento. Sai esattamente dove sei
+                       pronto per l'esame e dove no.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live demo card -->
+    <section class="feature-section">
+        <div class="container">
+            <div class="feedback-content">
+                <div class="feedback-text">
+                    <span class="section-eyebrow">// Una giornata con il tuo tutor</span>
+                    <h2 class="section-title">Lo studio, <span class="gradient-text">ridisegnato</span>.</h2>
+                    <p class="section-lead">
+                        Il tuo tutor non è una chat: è un compagno di studio che conosce il tuo programma, il
+                        tuo calendario, le tue priorità. Quando apri la sessione, sa già cosa serve oggi.
+                    </p>
+                    <div class="feedback-points">
+                        <div class="point">
+                            <div class="point-num">▸</div>
+                            <div>
+                                <h4>Mattina · Pianificazione</h4>
+                                <p>"Hai 3 ore studio oggi. Suggerisco 90 min di Fisica II (lacuna su onde
+                                   stazionarie), 60 min di esercizi Analisi II, 30 min di ripasso flashcard."</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-num">▸</div>
+                            <div>
+                                <h4>Studio · Esercizi guidati</h4>
+                                <p>"Prova questo esercizio. Se ti blocchi, ti do un suggerimento mirato — non la
+                                   soluzione completa. Voglio che ci arrivi tu."</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <div class="point-num">▸</div>
+                            <div>
+                                <h4>Sera · Sintesi</h4>
+                                <p>"Oggi hai consolidato il concetto di flusso magnetico. Domani: 20 min di
+                                   richiamo + nuovo argomento. Ho aggiornato il tuo formulario personale."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="login.html" class="btn btn-primary">Accedi al tuo tutor →</a>
+                </div>
+
+                <div class="feedback-visual">
+                    <div class="report-card">
+                        <div class="report-header">
+                            <div>
+                                <div class="report-title">Sessione di studio · Oggi</div>
+                                <div class="report-meta">Pianificata da: Tutor AI · Prof. Romano</div>
+                            </div>
+                            <div class="report-tag">v.AI</div>
+                        </div>
+
+                        <div class="report-section">
+                            <div class="report-label">Obiettivi della giornata</div>
+                            <div class="critical-list">
+                                <div style="display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0;font-size:13px;">
+                                    <span style="color:var(--ai-green);">✓</span>
+                                    <span>Ripasso teorema della divergenza</span>
+                                    <span style="color:var(--text-tertiary);font-size:12px;">25 min</span>
+                                </div>
+                                <div style="display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0;font-size:13px;border-top:1px solid var(--border);">
+                                    <span style="color:var(--ai-cyan);">●</span>
+                                    <span>Esercizi cambio di variabili (in corso)</span>
+                                    <span style="color:var(--ai-cyan);font-size:12px;">45 min</span>
+                                </div>
+                                <div style="display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0;font-size:13px;border-top:1px solid var(--border);">
+                                    <span style="color:var(--text-tertiary);">○</span>
+                                    <span>Quiz adattivo (8 domande)</span>
+                                    <span style="color:var(--text-tertiary);font-size:12px;">20 min</span>
+                                </div>
+                                <div style="display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0;font-size:13px;border-top:1px solid var(--border);">
+                                    <span style="color:var(--text-tertiary);">○</span>
+                                    <span>Flashcard formulario · 12 carte</span>
+                                    <span style="color:var(--text-tertiary);font-size:12px;">10 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="report-section">
+                            <div class="report-label">Stato competenze</div>
+                            <div class="neural-skills" style="margin:0;">
+                                <div class="skill-row">
+                                    <span class="skill-label">Integrali doppi</span>
+                                    <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                                    <span class="skill-pct">88%</span>
+                                </div>
+                                <div class="skill-row">
+                                    <span class="skill-label">Cambio di variabili</span>
+                                    <div class="skill-bar"><div class="skill-fill warn" style="width: 54%"></div></div>
+                                    <span class="skill-pct">54%</span>
+                                </div>
+                                <div class="skill-row">
+                                    <span class="skill-label">Th. divergenza</span>
+                                    <div class="skill-bar"><div class="skill-fill" style="width: 76%"></div></div>
+                                    <span class="skill-pct">76%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="suggestion-box">
+                            <p>💡 <strong>Suggerimento del tutor:</strong> hai studiato meglio di mattina questa
+                               settimana. Domani sposterei la sessione difficile nelle prime ore.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / ethics -->
+    <section class="info-section" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-eyebrow">// Sicurezza e fiducia</span>
+                <h2 class="section-title">AI <span class="gradient-text">trasparente</span>, sotto controllo umano.</h2>
+                <p class="section-lead">
+                    Ogni tutor è certificato dal docente, auditato dall'ateneo e i suoi output sono tracciabili
+                    fino alla fonte. Lo studente ha sempre l'ultima parola.
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🔒</div>
+                    <h3>I tuoi dati sono tuoi</h3>
+                    <p>Le sessioni di studio sono crittografate end-to-end e non lasciano l'infrastruttura del
+                       PoliTo. Le metriche aggregate vengono anonimizzate prima di qualsiasi analisi.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📜</div>
+                    <h3>Tracciabilità delle fonti</h3>
+                    <p>Ogni risposta del tutor cita il materiale di partenza: capitolo, pagina, autore. Niente
+                       allucinazioni, solo contenuti verificati dal docente.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚖️</div>
+                    <h3>Controllo del docente</h3>
+                    <p>Il professore può rivedere, correggere o silenziare in qualsiasi momento le risposte del
+                       proprio tutor. La responsabilità didattica resta umana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-eyebrow">// Domande frequenti</span>
+                <h2 class="section-title">Quello che gli studenti chiedono</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q">Il tutor AI sostituisce le lezioni in aula?</button>
+                    <div class="faq-a">
+                        <p>No. Il tutor AI integra la lezione frontale con uno studio individuale potenziato.
+                           Le lezioni in aula restano centrali: l'AI ti aiuta dopo la lezione, durante la
+                           preparazione dell'esame e nello studio quotidiano.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Posso fidarmi delle risposte? Sono sempre corrette?</button>
+                    <div class="faq-a">
+                        <p>Ogni risposta cita la fonte (capitolo, articolo, slide del docente). Inoltre il
+                           professore approva il dataset e modera il modello. In caso di dubbio, puoi sempre
+                           chiedere un confronto col docente o con i tutor umani del corso.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Il tutor segnala le mie difficoltà al professore?</button>
+                    <div class="faq-a">
+                        <p>Mai a livello individuale. Il docente riceve solo metriche aggregate e anonimizzate
+                           dell'intera classe. Le tue difficoltà personali restano tra te e il tuo tutor.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Posso usare il tutor durante l'esame?</button>
+                    <div class="faq-a">
+                        <p>No, nelle modalità di esame standard il tutor è disabilitato. Esistono però esami
+                           "co-AI" specifici, dove la collaborazione con l'AI è parte della valutazione (per
+                           esempio nei corsi di Ingegneria del Software o Data Science).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Quanto costa? Devo pagare un abbonamento?</button>
+                    <div class="faq-a">
+                        <p>Il tutor AI è incluso nelle tasse universitarie standard. Nessun costo aggiuntivo, nessun
+                           limite di utilizzo. È un servizio pubblico di ateneo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h2>Studia al fianco<br>della tua AI personale.</h2>
+                    <p>I tutor AI sono attivi su tutti i corsi del PoliTo dal 2038. Accedi al tuo dal portale
+                       studente.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="login.html" class="btn btn-primary btn-large">Vai al portale</a>
+                    <a href="feedback-ai.html" class="btn btn-ghost btn-large">Sezione docenti →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-mark small">
+                            <svg viewBox="0 0 60 60" fill="none">
+                                <rect x="4" y="4" width="52" height="52" rx="8" stroke="url(#footerGrad2)" stroke-width="2.5"/>
+                                <path d="M16 44V16H28C32 16 35 19 35 23C35 27 32 30 28 30H22" stroke="url(#footerGrad2)" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="42" cy="38" r="6" fill="url(#footerGrad2)"/>
+                                <defs>
+                                    <linearGradient id="footerGrad2" x1="0" y1="0" x2="60" y2="60">
+                                        <stop offset="0%" stop-color="#00d4ff"/>
+                                        <stop offset="100%" stop-color="#8b5cf6"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">PoliAI</span>
+                            <span class="logo-subtitle">Politecnico di Torino · 1859 — 2040</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">L'Università Aumentata. Dove la tradizione politecnica incontra
+                       l'intelligenza artificiale di nuova generazione.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ateneo</h4>
+                    <ul>
+                        <li><a href="#">Storia & Visione</a></li>
+                        <li><a href="#">Etica AI</a></li>
+                        <li><a href="#">Sostenibilità</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Didattica</h4>
+                    <ul>
+                        <li><a href="tutor-ai.html">Tutor AI</a></li>
+                        <li><a href="feedback-ai.html">Feedback AI</a></li>
+                        <li><a href="login.html">Portale studente</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contatti</h4>
+                    <ul>
+                        <li>Corso Duca degli Abruzzi 24</li>
+                        <li>10129 Torino, Italia</li>
+                        <li>info@poliai.polito.it</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>© 2040 Politecnico di Torino · P.IVA 00518460019</div>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie</a>
+                    <a href="#">Audit AI pubblico</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback AI - PoliAI 2040 | Questionari di fine corso, ridisegnati</title>
+    <meta name="description" content="Il PoliTo ha sostituito i vecchi questionari di fine corso con un report AI basato su dati reali di apprendimento, per migliorare i corsi anno dopo anno.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+
+    <div class="utility-bar">
+        <div class="container utility-content">
+            <div class="utility-left">
+                <span class="ai-status"><span class="status-dot"></span> Sistema PoliAI · Online</span>
+                <span class="utility-divider">|</span>
+                <span class="ai-info">Modello neurale v17.3 · Latenza 4ms</span>
+            </div>
+            <div class="utility-right">
+                <a href="#" class="utility-link">IT</a>
+                <a href="#" class="utility-link">EN</a>
+                <span class="utility-divider">|</span>
+                <a href="#" class="utility-link">Accessibilità Neurale</a>
+                <a href="#" class="utility-link">Mappa</a>
+                <a href="#" class="utility-link">Contatti</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo-link">
+                <div class="logo">
+                    <div class="logo-mark">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="4" y="4" width="52" height="52" rx="8" stroke="url(#logoGrad3)" stroke-width="2.5"/>
+                            <path d="M16 44V16H28C32 16 35 19 35 23C35 27 32 30 28 30H22" stroke="url(#logoGrad3)" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="42" cy="38" r="6" fill="url(#logoGrad3)"/>
+                            <circle cx="42" cy="38" r="2" fill="#0a0e27"/>
+                            <defs>
+                                <linearGradient id="logoGrad3" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#00d4ff"/>
+                                    <stop offset="100%" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">PoliAI</span>
+                        <span class="logo-subtitle">Politecnico di Torino · 2040</span>
+                    </div>
+                </div>
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#ateneo">Ateneo Aumentato</a></li>
+                    <li><a href="tutor-ai.html">Tutor AI</a></li>
+                    <li><a href="feedback-ai.html">Feedback AI</a></li>
+                    <li><a href="index.html#ricerca">Ricerca</a></li>
+                    <li><a href="index.html#campus">Campus Neurale</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn-portal">
+                    <span class="portal-dot"></span>
+                    Portale Studente
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="subpage-hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="orb orb-1"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="container subpage-hero-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                Didattica Aumentata
+                <span>›</span>
+                Feedback AI
+            </div>
+            <span class="section-eyebrow">// Valutazione della didattica</span>
+            <h1 class="subpage-title">
+                Addio questionari.<br>
+                Benvenuti <span class="gradient-text">report intelligenti</span>.
+            </h1>
+            <p class="subpage-lead">
+                I vecchi questionari di fine corso erano un rituale: compilati di fretta, raramente onesti.
+                Dal 2038 il PoliTo ha cambiato approccio: il feedback nasce dai dati reali di apprendimento
+                di tutti gli studenti, e viene tradotto dall'AI in un report comprensibile per il docente.
+            </p>
+        </div>
+    </section>
+
+    <!-- Compare old vs new -->
+    <section class="how-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">// Vecchio modello vs nuovo modello</span>
+                <h2 class="section-title">Da opinioni di fine semestre,<br>a evidenza continua.</h2>
+            </div>
+
+            <div class="how-grid">
+                <div class="how-card" style="opacity:0.8;">
+                    <div class="how-step-num" style="color:#ef4444;">— PRIMA · 2020 —</div>
+                    <h3>Questionario tradizionale</h3>
+                    <p>
+                        A fine corso lo studente riceveva un modulo da compilare. Una serie di domande generiche
+                        a scala 1-10, completate spesso senza attenzione, talvolta dimenticate.
+                    </p>
+                    <ul style="opacity:0.7;">
+                        <li>Tasso di compilazione: ~38%</li>
+                        <li>Risposte affidabili: difficile da stabilire</li>
+                        <li>Risultati arrivati al docente: mesi dopo</li>
+                        <li>Granularità: corso intero, non per argomento</li>
+                    </ul>
+                </div>
+
+                <div class="how-card">
+                    <div class="how-step-num">— OGGI · 2040 —</div>
+                    <h3>Report AI di didattica</h3>
+                    <p>
+                        Le metriche di studio raccolte dai tutor AI (lacune, esercizi più difficili, tempi
+                        impiegati per argomento) vengono aggregate, anonimizzate e tradotte in un report
+                        narrativo che il docente può leggere in 5 minuti.
+                    </p>
+                    <ul>
+                        <li>Copertura: 100% degli studenti attivi</li>
+                        <li>Granularità: per modulo, capitolo, esercizio</li>
+                        <li>Aggiornamento: settimanale, non a fine corso</li>
+                        <li>Suggerimenti AI per migliorare il syllabus</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Big report mockup -->
+    <section class="feature-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-eyebrow">// Anatomia del report</span>
+                <h2 class="section-title">Cosa vede il <span class="gradient-text">docente</span>.</h2>
+                <p class="section-lead">
+                    Il professore riceve un report leggibile, con pattern di classe e suggerimenti concreti su
+                    come ricalibrare il corso per l'anno successivo.
+                </p>
+            </div>
+
+            <div style="max-width: 920px; margin: 0 auto;">
+                <div class="report-card" style="padding: 40px;">
+                    <div class="report-header">
+                        <div>
+                            <div class="report-title">Report didattico AI · 2040</div>
+                            <div class="report-meta">Fisica II · Prof. M. Bianchi · 412 studenti</div>
+                        </div>
+                        <div class="report-tag">v.AI</div>
+                    </div>
+
+                    <!-- Salute del corso -->
+                    <div class="report-section">
+                        <div class="report-label">Salute generale del corso</div>
+                        <div class="report-score">
+                            <div class="score-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="42" fill="none" stroke="url(#scoreGradB)" stroke-width="8"
+                                            stroke-dasharray="264" stroke-dashoffset="40" stroke-linecap="round"
+                                            transform="rotate(-90 50 50)"/>
+                                    <defs>
+                                        <linearGradient id="scoreGradB" x1="0" y1="0" x2="100" y2="100">
+                                            <stop offset="0%" stop-color="#10b981"/>
+                                            <stop offset="100%" stop-color="#06b6d4"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <div class="score-text">85<span>/100</span></div>
+                            </div>
+                            <div class="score-detail">
+                                <div style="font-weight:600; color:var(--text-primary); margin-bottom:6px;">Eccellente</div>
+                                <div>+7 vs A.A. 2038/39</div>
+                                <div class="score-trend">↗ trend positivo da 3 anni</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Classroom narrative -->
+                    <div class="report-section">
+                        <div class="report-label">Sintesi narrativa del semestre</div>
+                        <div class="suggestion-box" style="background: rgba(139, 92, 246, 0.08); border-color: var(--ai-violet);">
+                            <p style="color:var(--text-primary); margin-bottom:10px;">
+                                Il corso è stato ben recepito nella prima metà del semestre. Dopo il modulo
+                                <strong>"Onde elettromagnetiche"</strong> (settimana 7) si registra un calo
+                                significativo dell'engagement e un aumento delle richieste al tutor.
+                            </p>
+                            <p style="color:var(--text-secondary);">
+                                Il <strong style="color:var(--ai-cyan);">68%</strong> della classe ha incontrato
+                                difficoltà sull'argomento <strong>"polarizzazione"</strong>: il salto formale tra
+                                la lezione 14 e gli esercizi proposti risulta il principale collo di bottiglia.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Critical topics -->
+                    <div class="report-section">
+                        <div class="report-label">Aree critiche emerse · top 5</div>
+                        <ul class="critical-list">
+                            <li>
+                                <span class="critical-name">Polarizzazione (mod. 4)</span>
+                                <span class="critical-bar"><span style="width:81%"></span></span>
+                                <span class="critical-pct">81% lacune</span>
+                            </li>
+                            <li>
+                                <span class="critical-name">Onde stazionarie</span>
+                                <span class="critical-bar"><span style="width:64%"></span></span>
+                                <span class="critical-pct">64% lacune</span>
+                            </li>
+                            <li>
+                                <span class="critical-name">Eq. di Maxwell — divergenza</span>
+                                <span class="critical-bar"><span style="width:47%"></span></span>
+                                <span class="critical-pct">47% lacune</span>
+                            </li>
+                            <li>
+                                <span class="critical-name">Effetto Doppler</span>
+                                <span class="critical-bar"><span style="width:33%"></span></span>
+                                <span class="critical-pct">33% lacune</span>
+                            </li>
+                            <li>
+                                <span class="critical-name">Interferenza di Young</span>
+                                <span class="critical-bar"><span style="width:21%"></span></span>
+                                <span class="critical-pct">21% lacune</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Engagement chart -->
+                    <div class="report-section">
+                        <div class="report-label">Engagement settimanale (ore di studio mediane)</div>
+                        <div class="bar-chart">
+                            <div class="bar"><span class="b" style="height:60%"></span><span class="lab">S1</span></div>
+                            <div class="bar"><span class="b" style="height:75%"></span><span class="lab">S2</span></div>
+                            <div class="bar"><span class="b" style="height:80%"></span><span class="lab">S3</span></div>
+                            <div class="bar"><span class="b" style="height:85%"></span><span class="lab">S4</span></div>
+                            <div class="bar"><span class="b" style="height:78%"></span><span class="lab">S5</span></div>
+                            <div class="bar"><span class="b" style="height:90%"></span><span class="lab">S6</span></div>
+                            <div class="bar"><span class="b warn" style="height:42%"></span><span class="lab">S7</span></div>
+                            <div class="bar"><span class="b warn" style="height:38%"></span><span class="lab">S8</span></div>
+                            <div class="bar"><span class="b" style="height:65%"></span><span class="lab">S9</span></div>
+                            <div class="bar"><span class="b" style="height:72%"></span><span class="lab">S10</span></div>
+                            <div class="bar"><span class="b" style="height:88%"></span><span class="lab">S11</span></div>
+                            <div class="bar"><span class="b" style="height:95%"></span><span class="lab">S12</span></div>
+                        </div>
+                    </div>
+
+                    <!-- AI Suggestions -->
+                    <div class="report-section">
+                        <div class="report-label">3 azioni concrete suggerite dall'AI</div>
+                        <div class="suggestion-list">
+                            <div class="suggest-row">
+                                <div class="suggest-num">01</div>
+                                <div>
+                                    <div class="suggest-title">Inserire 2 lezioni intermedie sulla polarizzazione</div>
+                                    <p>Il salto concettuale tra le lezioni 13 e 15 è troppo brusco. Il <strong>78%</strong>
+                                       degli studenti ha richiesto chiarimenti aggiuntivi al tutor.</p>
+                                </div>
+                            </div>
+                            <div class="suggest-row">
+                                <div class="suggest-num">02</div>
+                                <div>
+                                    <div class="suggest-title">Sostituire l'esercizio 4.7 della raccolta</div>
+                                    <p>L'esercizio richiede un passaggio non spiegato in classe. Tempo medio di
+                                       risoluzione 3,2× rispetto agli altri esercizi del modulo.</p>
+                                </div>
+                            </div>
+                            <div class="suggest-row">
+                                <div class="suggest-num">03</div>
+                                <div>
+                                    <div class="suggest-title">Anticipare il modulo 6 di una settimana</div>
+                                    <p>Gli studenti dimostrano di essere pronti prima del previsto. Lo spostamento
+                                       libererebbe spazio per un modulo di approfondimento finale.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="text-align:center; padding: 24px 0 0; border-top: 1px solid var(--border); margin-top: 20px;">
+                        <p style="font-size: 12px; color: var(--text-tertiary);">
+                            Report generato il 28 aprile 2040 · Dati aggregati e anonimizzati · Audit ID: PT-FB-2040-08821
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section class="info-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">// Pipeline</span>
+                <h2 class="section-title">Come nasce il report.</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">📡</div>
+                    <h3>1. Raccolta passiva</h3>
+                    <p>I tutor AI registrano (con consenso esplicito dello studente) i pattern di studio: tempo
+                       per argomento, difficoltà degli esercizi, frequenza dei chiarimenti richiesti.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🛡️</div>
+                    <h3>2. Anonimizzazione</h3>
+                    <p>I dati vengono aggregati a livello di classe. Il docente non vede mai il singolo studente,
+                       solo distribuzioni statistiche e pattern di gruppo.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🧠</div>
+                    <h3>3. Sintesi AI</h3>
+                    <p>Un modello neurale specializzato traduce le metriche in un report narrativo, evidenziando
+                       i punti di crisi e suggerendo azioni concrete e calibrate sul corso.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">👨‍🏫</div>
+                    <h3>4. Revisione del docente</h3>
+                    <p>Il professore legge il report, lo discute con i colleghi del consiglio di corso e decide
+                       cosa adottare per il prossimo anno accademico.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔁</div>
+                    <h3>5. Aggiornamento del corso</h3>
+                    <p>Le modifiche vengono incorporate nel syllabus, nei materiali e nel tutor AI del corso.
+                       L'anno successivo si parte da una versione migliorata.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🔍</div>
+                    <h3>6. Audit pubblico</h3>
+                    <p>Le metriche di alto livello (senza dati personali) sono pubbliche. Chiunque può verificare
+                       che il sistema funzioni in modo equo e trasparente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="info-section" style="padding-top: 0;">
+        <div class="container">
+            <div style="background: var(--gradient-soft); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 56px; text-align: center; max-width: 880px; margin: 0 auto;">
+                <div style="font-family: 'Space Grotesk', sans-serif; font-size: 64px; line-height: 0.5; color: var(--ai-cyan); margin-bottom: 24px;">"</div>
+                <p style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; line-height: 1.4; font-weight: 500; margin-bottom: 24px; letter-spacing: -0.3px;">
+                    Per la prima volta in 30 anni di insegnamento, ho capito esattamente <em>dove</em> i miei
+                    studenti si bloccano. Non è più un'opinione: è dato.
+                </p>
+                <div style="display: inline-flex; align-items: center; gap: 16px;">
+                    <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--gradient-primary);"></div>
+                    <div style="text-align: left;">
+                        <div style="font-weight: 600;">Prof. Marco Bianchi</div>
+                        <div style="font-size: 13px; color: var(--text-tertiary);">Dipartimento di Fisica · PoliTo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h2>Una didattica che<br>impara da sé stessa.</h2>
+                    <p>Il PoliTo è il primo ateneo europeo ad aver completamente sostituito i questionari di
+                       fine corso con un sistema di feedback AI continuo e trasparente.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="tutor-ai.html" class="btn btn-primary btn-large">Tutor AI ←</a>
+                    <a href="index.html" class="btn btn-ghost btn-large">Torna alla home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-mark small">
+                            <svg viewBox="0 0 60 60" fill="none">
+                                <rect x="4" y="4" width="52" height="52" rx="8" stroke="url(#footerGrad3)" stroke-width="2.5"/>
+                                <path d="M16 44V16H28C32 16 35 19 35 23C35 27 32 30 28 30H22" stroke="url(#footerGrad3)" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="42" cy="38" r="6" fill="url(#footerGrad3)"/>
+                                <defs>
+                                    <linearGradient id="footerGrad3" x1="0" y1="0" x2="60" y2="60">
+                                        <stop offset="0%" stop-color="#00d4ff"/>
+                                        <stop offset="100%" stop-color="#8b5cf6"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">PoliAI</span>
+                            <span class="logo-subtitle">Politecnico di Torino · 1859 — 2040</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">L'Università Aumentata. Dove la tradizione politecnica incontra
+                       l'intelligenza artificiale di nuova generazione.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ateneo</h4>
+                    <ul>
+                        <li><a href="#">Storia & Visione</a></li>
+                        <li><a href="#">Etica AI</a></li>
+                        <li><a href="#">Sostenibilità</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Didattica</h4>
+                    <ul>
+                        <li><a href="tutor-ai.html">Tutor AI</a></li>
+                        <li><a href="feedback-ai.html">Feedback AI</a></li>
+                        <li><a href="login.html">Portale studente</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contatti</h4>
+                    <ul>
+                        <li>Corso Duca degli Abruzzi 24</li>
+                        <li>10129 Torino, Italia</li>
+                        <li>info@poliai.polito.it</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>© 2040 Politecnico di Torino · P.IVA 00518460019</div>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookie</a>
+                    <a href="#">Audit AI pubblico</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
